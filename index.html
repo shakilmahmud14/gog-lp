@@ -1,0 +1,2524 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!-- Meta setup -->
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta name="keywords" content="">
+        <meta name="decription" content="">
+        <title>GOG Landing Page</title>
+        <!-- main style   -->
+
+        <style>
+             @-ms-viewport {
+                width: device-width;
+            }
+
+            @import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+            :root {
+                --nunito: "Nunito", sans-serif;
+                --Constantia: "Constantia";
+            }
+
+            html {
+                -webkit-box-sizing: border-box;
+                box-sizing: border-box;
+                -ms-overflow-style: scrollbar;
+                scroll-behavior: smooth;
+            }
+
+            *,
+            *::before,
+            *::after {
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+            }
+
+            h1,
+            h2,
+            h3,
+            h5,
+            h6,
+            p {
+                margin: 0;
+            }
+
+            a,
+            a:hover {
+                text-decoration: none;
+                display: inline-block;
+            }
+
+            ul {
+                list-style-type: none;
+                padding: 0;
+                margin: 0;
+            }
+
+            img {
+                width: 100%;
+            }
+
+            body {
+                font-family: "Nunito Sans", sans-serif;
+                font-size: 26px;
+                font-weight: 400;
+                background: #FFF;
+                color: #212121;
+                margin: 0;
+                padding: 0;
+            }
+
+            .text-center {
+                text-align: center;
+            }
+
+            .font-italic {
+                font-style: italic;
+            }
+
+            .text-underline {
+                text-decoration: underline;
+            }
+
+            .container {
+                margin-inline: auto;
+            }
+
+            /*========= header area start hare ====== */
+
+            .header-area {
+                padding: 26px;
+                background: #0386C0;
+            }
+
+            /*========= header area end hare  ============*/
+
+            /*======= hero area style start hare ====== */
+
+            .hero-wrapper {
+                display: flex;
+                flex-direction: column;
+                gap: 50px;
+                max-width: 1130px;
+                margin-inline: auto;
+                padding-block: 50px;
+            }
+
+            .hero-wrapper h2 {
+                color: #212121;
+                text-align: center;
+                font-size: 48px;
+                font-style: normal;
+                font-weight: 900;
+                line-height: normal;
+            }
+
+            .hero-wrapper h2 span {
+                color: #0386C0;
+            }
+
+            .video-container .video {
+                width: 100%;
+                height: 100%;
+                border-radius: 15px;
+                background: #7C7C7C;
+                aspect-ratio: 16 / 9;
+                overflow: hidden;
+            }
+
+            .video-container .video > div {
+                width: 100%;
+                height: 100%;
+            }
+
+            .hero-inner-block p {
+                font-size: 32px;
+            }
+
+            .imagine-wrapper {
+                display: flex;
+                flex-direction: column;
+                gap: 50px;
+                border-radius: 50px;
+                background: #999;
+                padding: 50px 59px;
+                color: #fff;
+                position: relative;
+            }
+
+            .imagine-wrapper h4 {
+                color: #FFF;
+                text-align: center;
+                font-size: 48px;
+                font-style: normal;
+                font-weight: 800;
+                line-height: normal;
+            }
+
+            .light-bulb-img {
+                position: absolute;
+                top: -58px;
+                left: -71px;
+                z-index: 2;
+            }
+
+            /*========= hero area end hare ========= */
+
+            /*===== genius area style start hare ====== */
+
+            .genius-area {
+                padding: 50px 30px;
+                background: #0386C0;
+                color: #fff;
+            }
+
+            .genius-wrapper {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 45px;
+            }
+
+            .genius-wrapper h2 {
+                display: flex;
+                align-items: baseline;
+                justify-content: center;
+                gap: 7px;
+            }
+
+            .genius-wrapper h2 img {
+                width: 71px;
+            }
+
+            .genius-wrapper h2 {
+                color: #FFF;
+                text-align: center;
+                font-size: 48px;
+                font-style: normal;
+                font-weight: 800;
+                line-height: normal;
+            }
+
+            .genius-wrapper .pera-one {
+                max-width: 1075px;
+            }
+
+            .genius-power-wrapper {
+                display: flex;
+                max-width: 901px;
+                padding: 30px;
+                flex-direction: column;
+                align-items: center;
+                gap: 30px;
+                border-radius: 15px;
+                background: #FFF;
+                color: #464646;
+            }
+
+            .genius-power-wrapper li {
+                font-weight: 700;
+            }
+
+            .genius-power-wrapper p span {
+                font-weight: 900;
+            }
+
+            /*============= genius area style end hare ============= */
+
+            /*========== child gain area style start hare ======== */
+
+            .child-gain-area {
+                padding: 50px 30px;
+            }
+
+            .child-gain-wrapper {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 70px;
+            }
+
+            .child-gain-wrapper h4 {
+                color: #0386C0;
+                text-align: center;
+                font-size: 40px;
+                font-style: normal;
+                font-weight: 900;
+                line-height: 100%;
+                max-width: 363px;
+            }
+
+            .child-gain-wrapper h4 span {
+                color: #1A1A1B;
+            }
+
+            /*========== child gain area style end hare ============ */
+
+            /*=========== why grade area style start hare ========== */
+
+            .why-grade-area {
+                padding: 50px 30px;
+                background: url(images/why-grade-bg.png) no-repeat;
+                background-size: cover;
+                background-position: center;
+            }
+
+            .why-grade-wrapper {
+                max-width: 1386px;
+                margin-inline: auto;
+                display: flex;
+                flex-direction: column;
+                gap: 35px;
+                border-radius: 40px;
+                background: #FFF;
+                box-shadow: 0 4px 4.9px 0 rgba(0, 0, 0, 0.17);
+                padding: 50px 100px;
+                color: #484848;
+                line-height: 120%;
+            }
+
+            .whay-grade-block {
+                display: flex;
+                flex-direction: column;
+                gap: 35px;
+            }
+
+            .why-grade-wrapper h4 {
+                font-size: 32px;
+                font-style: normal;
+                font-weight: 900;
+                line-height: 100%;
+            }
+
+            .why-grade-wrapper ul {
+                padding-left: 25px;
+                list-style-type: disc;
+            }
+
+            .opher-brayer-block {
+                display: flex;
+                align-items: center;
+                gap: 15px;
+            }
+
+            .opher-brayer-block .opher-content {
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+                flex: 1;
+            }
+
+            .opher-image {
+                flex: 1;
+            }
+
+            /*============ why grade area style end hare =========== */
+
+            /*========== secret genius area style start hare ======= */
+
+            .secret-genius-area {
+                padding: 50px 30px;
+                background: #0386C0;
+            }
+
+            .secrect-genius-wrapper {
+                max-width: 1380px;
+                margin-inline: auto;
+                padding: 50px;
+                border-radius: 20px;
+                background: #FFF;
+                display: flex;
+                flex-direction: column;
+                color: #484848;
+                gap: 50px;
+            }
+
+            .secrect-genius-wrapper h2 {
+                text-align: center;
+                font-size: 48px;
+                font-style: normal;
+                font-weight: 900;
+                line-height: 100%;
+            }
+
+            .secret-genius-block {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 40px;
+                max-width: 1040px;
+                margin-inline: auto;
+                text-align: center;
+            }
+
+            .genius-actions {
+                display: flex;
+                align-items: center;
+                gap: 60px 150px;
+                max-width: 1040px;
+                width: 100%;
+                margin-inline: auto;
+                flex-wrap: wrap;
+            }
+
+            .genius-actions a {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-radius: 20px;
+                background: #FFF;
+                box-shadow: 0 3px 10px 0 rgba(0, 0, 0, 0.40);
+                padding: 20px;
+                color: #484848;
+                font-size: 30px;
+                font-style: normal;
+                font-weight: 900;
+                line-height: normal;
+                width: calc(50% - 75px);
+                text-align: center;
+            }
+
+            /*========== secrect genius area style end hare ======= */
+
+            /*=========== true story area style start hare ========= */
+
+            .true-story-area {
+                padding: 50px 30px;
+                padding-bottom: 80px;
+            }
+
+            .true-story-wrapper {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 50px;
+                max-width: 1384px;
+                margin-inline: auto;
+            }
+
+            .true-story-wrapper h2 {
+                color: #000;
+                font-size: 48px;
+                font-style: normal;
+                font-weight: 900;
+                line-height: normal;
+                text-align: center;
+            }
+
+            .true-story-wrapper h2 span {
+                color: #0386C0;
+            }
+
+            .true-story-inner {
+                display: flex;
+                align-items: center;
+                gap: 38px;
+            }
+
+            .true-story-inner .story-content {
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                gap: 25px;
+            }
+
+            /*=========== ture story area style end hare ========== */
+
+            /*========= tony robbins area style start hare ======== */
+
+            .tony-robbins-area {
+                padding: 0 30px;
+                background: #0386C0;
+            }
+
+            .tony-robbins-wrapper {
+                display: flex;
+                align-items: center;
+                gap: 70px;
+                position: relative;
+            }
+
+            .tony-robbins-image {
+                height: 100%;
+                margin: 0;
+                line-height: 0;
+            }
+
+            .tony-robbins-image img {
+                margin-top: -100px;
+            }
+
+            .tony-quote-box {
+                max-width: 712px;
+                flex: 1;
+                padding: 15px 25px;
+                border-radius: 15px;
+                background: #FFF;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                position: relative;
+                z-index: 2;
+            }
+
+            .tony-quote-box p {
+                max-width: 548px;
+                color: #1A1A1B;
+                font-size: 36px;
+            }
+
+            .tony-quote-box::before {
+                content: '“';
+                color: #FFCB00;
+                font-size: 450px;
+                font-style: normal;
+                font-weight: 700;
+                line-height: normal;
+                display: flex;
+                width: 230px;
+                height: 141px;
+                transform: rotate(11.931deg);
+                flex-direction: column;
+                justify-content: center;
+                position: absolute;
+                left: -190px;
+                top: 55px;
+                z-index: -1;
+            }
+
+            .tony-quote-box::after {
+                content: 'Tony Robbins';
+                display: block;
+                padding: 15px 25px;
+                border-radius: 15px;
+                background: #FC0;
+                color: #000;
+                font-size: 36px;
+                font-style: normal;
+                font-weight: 800;
+                line-height: normal;
+                position: absolute;
+                right: -115px;
+                bottom: -39px;
+            }
+
+            .about-tony-robbins {
+                padding: 10px;
+                border-radius: 10px;
+                background: #165F8F;
+                color: #FFF;
+                text-align: center;
+                font-size: 22px;
+                font-style: normal;
+                font-weight: 700;
+                line-height: normal;
+                max-width: 455px;
+                position: absolute;
+                bottom: 24px;
+                left: 0;
+            }
+
+            .tony-robbins-full {
+                display: none;
+            }
+
+            /*============= tony robbins area style end hare ========== */
+
+            /*=============== you get area style start hare =========== */
+
+            .you-get-area {
+                padding: 50px 30px;
+                overflow: hidden;
+            }
+
+            .you-get-wrapper {
+                display: flex;
+                flex-direction: column;
+                gap: 50px;
+                max-width: 1276px;
+                margin-inline: auto;
+            }
+
+            .you-get-wrapper h4 {
+                border-radius: 35px;
+                background: #FC0;
+                box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
+                padding: 10px 65px;
+                max-width: 500px;
+                margin-inline: auto;
+                color: #1A1A1B;
+                font-size: 36px;
+                font-style: normal;
+                font-weight: 800;
+                line-height: normal;
+            }
+
+            .moneybeck-card {
+                display: flex;
+                align-items: baseline;
+                padding: 30px 60px;
+                border-radius: 50px;
+                background: #EDEDED;
+                position: relative;
+                z-index: 2;
+            }
+
+            .moneybeck-left {
+                width: 40px;
+            }
+
+            .moneybeck-content {
+                display: flex;
+                flex-direction: column;
+                gap: 30px;
+                flex: 1;
+                max-width: 775px;
+            }
+
+            .moneybeck-content p span {
+                font-weight: 900;
+            }
+
+            .megazine-book {
+                position: absolute;
+                left: 686px;
+                bottom: 200px;
+                right: -300px;
+                z-index: -1;
+            }
+
+            .megazine-book-image {
+                display: none;
+            }
+
+            /*=============== you get area style end hare ================ */
+
+            /*============ perent says area style start hare ========= */
+
+            .perent-says-area {
+                padding: 50px 30px;
+                background: #165F8F;
+            }
+
+            .perent-says-wrapper {
+                padding: 60px 40px;
+                display: flex;
+                flex-direction: column;
+                gap: 60px;
+                border-radius: 40px;
+                background: #FFF;
+            }
+
+            .perent-says-wrapper h2 {
+                color: #484848;
+                text-align: center;
+                font-size: 48px;
+                font-style: normal;
+                font-weight: 900;
+                line-height: 100%;
+            }
+
+            .perent-says-list {
+                display: flex;
+                align-items: center;
+                flex-wrap: wrap;
+                gap: 35px 29px;
+            }
+
+            .perent-says-list a {
+                display: block;
+                width: calc((100% / 3) - 20px);
+            }
+
+            .perent-says-list a img {
+                width: 100%;
+                max-height: 253px;
+                border-radius: 30px;
+                box-shadow: 0 3px 10px 0 rgba(0, 0, 0, 0.25);
+            }
+
+            /*=============== Perent says area style end hare ============ */
+
+            /*=============== harlan quote area style start hare =========== */
+
+            .harlan-quote-area {
+                padding: 30px;
+                background: url(images/HARLAN-QUOTE.png) no-repeat;
+                background-size: cover;
+                background-position: center;
+            }
+
+            .harlan-quote-wrapper {
+                max-width: 1273px;
+                margin-inline: auto;
+                padding: 20px;
+                background: #FFF;
+                display: flex;
+            }
+
+            .harlan-quote-wrapper .quote-icons {
+                color: #165F8F;
+                font-size: 200px;
+                font-style: normal;
+                font-weight: 600;
+                line-height: normal;
+                display: flex;
+                width: 94px;
+                height: 117px;
+                flex-direction: column;
+                justify-content: center;
+            }
+
+            .quote-content {
+                display: flex;
+                flex-direction: column;
+                gap: 35px;
+                flex: 1;
+            }
+
+            .quoter-info {
+                margin-left: auto;
+                text-align: right;
+                display: flex;
+                flex-direction: column;
+                align-items: end;
+            }
+
+            .quoter-image img {
+                width: 135px;
+                height: 135px;
+                border-radius: 50%;
+                object-fit: cover;
+            }
+
+            .quoter-info .quoter-name {
+                padding: 5px 10px;
+                max-width: 264px;
+                color: #000;
+                font-size: 25px;
+                font-style: normal;
+                font-weight: 300;
+                line-height: normal;
+                background: #FC0;
+            }
+
+            .quoter-info .quoter-name span {
+                font-weight: 700;
+            }
+
+            .quoter-info .quoter-profession {
+                padding: 10px 15px;
+                background: #166BA3;
+                color: #FFF;
+                font-size: 18px;
+                font-style: normal;
+                font-weight: 800;
+                line-height: normal;
+            }
+
+            /*============ harlen quote area end hare ============= */
+
+            /*=========== final thoughts area style start hare ====== */
+
+            .final-toughts-area {
+                padding: 50px 30px;
+                background: #0386C0;
+            }
+
+            .toughts-wrapper {
+                display: flex;
+                flex-direction: column;
+                gap: 60px;
+                border-radius: 40px;
+                background: #FFF;
+                padding: 50px 99px;
+                align-items: center;
+            }
+
+            .toughts-wrapper h4 {
+                color: #165F8F;
+                text-align: center;
+                font-size: 48px;
+                font-style: italic;
+                font-weight: 900;
+                line-height: normal;
+            }
+
+            .thoughts-block {
+                max-width: 1052px;
+                display: flex;
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .toughts-wrapper h2 {
+                color: #165F8F;
+                text-align: center;
+                font-size: 64px;
+                font-style: normal;
+                font-weight: 900;
+                line-height: normal;
+            }
+
+            .toughts-wrapper .game-price {
+                color: #FE9400;
+                text-align: center;
+                font-size: 96px;
+                font-style: italic;
+                font-weight: 900;
+                line-height: normal;
+            }
+
+            .game-buy-btn a {
+                padding: 10px 15px;
+                border-radius: 20px;
+                background: #00C660;
+                box-shadow: 0 7px 0 0 #009A4B;
+                color: #FFF;
+                text-align: center;
+                font-size: 48px;
+                font-style: normal;
+                font-weight: 900;
+                line-height: normal;
+            }
+
+            .thoughts-block-two {
+                display: flex;
+                flex-direction: column;
+                gap: 40px;
+                max-width: 1284px;
+            }
+
+            .free-gifts-area {
+                padding: 50px 30px;
+                background: #00293F;
+                color: #fff;
+            }
+
+            .free-gifts-wrapper {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 50px;
+            }
+
+            .free-gifts-wrapper h2 {
+                color: #FECB00;
+                text-align: center;
+                font-size: 64px;
+                font-style: normal;
+                font-weight: 900;
+                line-height: normal;
+            }
+
+            .free-gifts-wrapper h4 {
+                color: #FFF;
+                text-align: center;
+                font-size: 48px;
+                font-style: italic;
+                font-weight: 900;
+                line-height: normal;
+                max-width: 682px;
+                margin-inline: auto;
+            }
+
+            .free-gifts-bottom {
+                display: flex;
+                align-items: center;
+                gap: 50px;
+                max-width: 1440px;
+                padding-inline: 40px;
+            }
+
+            .free-gifts-content {
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            /*============ free gifts area style end hare ======== */
+
+            /*========== discover area style start hare =========== */
+
+            .discover-area {
+                display: flex;
+                flex-direction: column;
+                gap: 50px;
+            }
+
+            .discover-top {
+                padding: 30px;
+                background: #FECB00;
+            }
+
+            .discover-wrapper h2 {
+                color: #101010;
+                text-align: center;
+                font-size: 48px;
+                font-style: normal;
+                font-weight: 900;
+                line-height: normal;
+            }
+
+            .discover-main {
+                max-width: 1332px;
+                margin-inline: auto;
+                padding-inline: 30px;
+            }
+
+            .discover-main ul {
+                padding-left: 25px;
+                list-style: disc;
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            /* footer area start hare  */
+
+            .footer-area {
+                padding: 35px 0;
+                background: #1A1A1B;
+                text-align: center;
+            }
+
+            .footer-nav {
+                padding: 35px 0;
+            }
+
+            .footer-nav ul {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 35px;
+            }
+
+            .footer-nav ul li a {
+                color: #FFF;
+                font-size: 30px;
+                font-style: normal;
+                font-weight: 700;
+                line-height: normal;
+                transition: 0.3s;
+            }
+
+            .footer-nav ul li a:hover {
+                color: #FF700B;
+            }
+
+            .copyright-text p {
+                color: #818181;
+                font-size: 32px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: normal;
+            }
+
+            .site-logo img {
+                max-width: 266px;
+            }
+            .hero-wrapper p {
+                line-height: 150%;
+            }
+            .gain-list-card ul li {
+                line-height: 150%;
+            }
+            .gain-list-card ul {
+                display: flex;
+                flex-direction: column;
+                gap: 5px;
+            }
+
+            .whay-grade-block p {
+                line-height: 133%;
+            }
+            .secrect-genius-wrapper p {
+                line-height: 150%;
+            }
+            .true-story-wrapper p {
+                line-height: 126%;
+            }
+            .you-get-wrapper ul li {
+                line-height: 150%;
+            }
+            .moneybeck-content p {
+                line-height: 135%;
+            }
+            .quote-content p {
+                    font-weight: 600;
+                    line-height: 150%;
+            }
+            .thoughts-block-two p {
+                line-height: 156%;
+            }
+            .toughts-wrapper p {
+                line-height: 156%;
+                font-size: 32px;
+            }
+            .discover-main li {
+                line-height: 230%;
+            }
+
+        /*========== responsive mode  =============*/
+
+        /* Xtra Large Screen - Others  */
+
+        @media screen and (min-width: 1600px) {
+            .container {
+                max-width: 1580px;
+            }
+        }
+
+        @media screen and (min-width: 1400px) and (max-width: 1599px) {
+            .container {
+                max-width: 1230px;
+            }
+            .megazine-book {
+                right: -130px;
+            }
+        }
+
+        /* Large Screen - Others */
+
+        @media screen and (min-width: 1200px) and (max-width: 1399px) {
+            .container {
+                max-width: 1170px;
+            }
+            /* hero area  */
+            .light-bulb-img {
+                top: -58px;
+                left: -40px;
+            }
+            /* tony robbins area  */
+            .tony-quote-box::after {
+                right: -20px;
+                bottom: -50px;
+            }
+            .tony-quote-box p {
+                font-size: 34px;
+            }
+            /* you get area  */
+            .megazine-book {
+                right: -100px;
+                bottom: 250px;
+            }
+        }
+
+        /* Medium Screen - Others  */
+
+        @media screen and (min-width: 992px) and (max-width: 1199px) {
+            body {
+                font-size: 24px;
+            }
+            .container {
+                max-width: 960px;
+            }
+            /* hero area  */
+            .light-bulb-img {
+                top: -58px;
+                left: -40px;
+            }
+            .hero-wrapper {
+                padding-inline: 30px;
+                gap: 40px;
+            }
+            .hero-wrapper h2 {
+                font-size: 42px;
+            }
+            .hero-inner-block p {
+                font-size: 28px;
+            }
+            .imagine-wrapper h4 {
+                font-size: 42px;
+            }
+            /* genius area  */
+            .genius-wrapper h2 {
+                font-size: 42px;
+            }
+            .genius-wrapper {
+                gap: 40px;
+            }
+            .genius-wrapper h2 img {
+                width: 60px;
+            }
+            /* child gain area  */
+            .child-gain-wrapper h4 {
+                font-size: 35px;
+            }
+            .child-gain-wrapper {
+                gap: 50px;
+            }
+            /* why grade area  */
+            .why-grade-wrapper {
+                gap: 30px;
+                padding: 45px 70px;
+            }
+            .why-grade-wrapper h4 {
+                font-size: 30px;
+            }
+            /* secret genius area  */
+            .secrect-genius-wrapper h2 {
+                font-size: 42px;
+            }
+            .secrect-genius-wrapper {
+                gap: 40px;
+            }
+            .genius-actions {
+                gap: 50px 100px;
+            }
+            .genius-actions a {
+                font-size: 28px;
+                width: calc(50% - 50px);
+            }
+            /*======= true story area ======== */
+            .story-images {
+                max-width: 410px;
+            }
+            .true-story-wrapper h2 {
+                font-size: 42px;
+            }
+            /* tony robbins area  */
+            .tony-quote-box::after {
+                right: -20px;
+                bottom: -50px;
+                font-size: 30px;
+            }
+            .tony-quote-box p {
+                font-size: 30px;
+            }
+            .tony-robbins-image img {
+                max-width: 350px;
+            }
+            .tony-quote-box::before {
+                font-size: 400px;
+                left: -170px;
+            }
+            .about-tony-robbins {
+                font-size: 20px;
+                max-width: 400px;
+            }
+            /* you get area  */
+            .megazine-book {
+                right: -100px;
+                bottom: 295px;
+            }
+            .you-get-wrapper h4 {
+                font-size: 30px;
+            }
+            .you-get-area {
+                padding: 40px 30px;
+            }
+            .you-get-wrapper {
+                gap: 40px;
+            }
+            /* perent says area  */
+            .perent-says-wrapper {
+                padding: 40px 35px;
+                gap: 50px;
+            }
+            .perent-says-wrapper h2 {
+                font-size: 42px;
+            }
+            /* final thoughts area  */
+            .toughts-wrapper h4 {
+                font-size: 42px;
+            }
+            .toughts-wrapper {
+                padding: 40px 80px;
+                gap: 40px;
+            }
+            .toughts-wrapper h2 {
+                font-size: 50px;
+            }
+            .toughts-wrapper .game-price {
+                font-size: 80px;
+            }
+            .game-buy-btn a {
+                font-size: 42px;
+            }
+            /* free gifts area  */
+            .free-gifts-wrapper h2 {
+                font-size: 45px;
+            }
+            .free-gifts-wrapper h4 {
+                font-size: 40px;
+            }
+            .discover-wrapper h2 {
+                font-size: 42px;
+            }
+            .price-details-box a {
+                font-size: 28px;
+            }
+            .package-price h2 {
+                font-size: 75px;
+            }
+        }
+
+        /* Small Screen - Tablate */
+
+        @media screen and (min-width: 768px) and (max-width: 991px) {
+            body {
+                font-size: 23px;
+            }
+            .container {
+                max-width: 740px;
+            }
+            /* hero area  */
+            .light-bulb-img {
+                top: -45px;
+                left: -25px;
+                max-width: 100px;
+                height: 100px;
+            }
+            .hero-wrapper {
+                padding-inline: 30px;
+                gap: 30px;
+                padding-block: 30px;
+            }
+            .hero-wrapper h2 {
+                font-size: 35px;
+            }
+            .hero-inner-block p {
+                font-size: 25px;
+            }
+            .imagine-wrapper h4 {
+                font-size: 35px;
+            }
+            .imagine-wrapper {
+                padding: 40px 40px;
+                gap: 20px;
+            }
+            .site-logo img {
+                max-width: 220px;
+            }
+            /* genius area  */
+            .genius-area {
+                padding: 40px 30px;
+            }
+            .genius-power-wrapper {
+                gap: 30px;
+                padding: 25px;
+            }
+            .genius-wrapper h2 {
+                font-size: 35px;
+            }
+            .genius-wrapper {
+                gap: 35px;
+            }
+            .genius-wrapper h2 img {
+                width: 55px;
+            }
+            /* child gain area  */
+            .child-gain-wrapper h4 {
+                font-size: 30px;
+            }
+            .child-gain-wrapper {
+                flex-direction: column;
+                gap: 35px;
+            }
+            .child-gain-area {
+                padding: 40px;
+            }
+            /* why grade area  */
+            .why-grade-wrapper {
+                gap: 30px;
+                padding: 30px 40px;
+            }
+            .why-grade-wrapper h4 {
+                font-size: 25px;
+            }
+            .whay-grade-block {
+                gap: 20px;
+            }
+            /* secret genius area  */
+            .secret-genius-area {
+                padding: 40px 30px;
+            }
+            .secrect-genius-wrapper h2 {
+                font-size: 35px;
+            }
+            .secrect-genius-wrapper {
+                gap: 30px;
+                padding: 30px 25px;
+            }
+            .genius-actions {
+                gap: 45px 60px;
+            }
+            .genius-actions a {
+                font-size: 22px;
+                width: calc(50% - 30px);
+                padding: 15px;
+            }
+            .secret-genius-block {
+                gap: 25px;
+            }
+            /*======= true story area ======== */
+            .story-images {
+                max-width: 330px;
+            }
+            .true-story-wrapper h2 {
+                font-size: 35px;
+            }
+            .true-story-inner {
+                gap: 25px;
+            }
+            .true-story-inner .story-content {
+                gap: 25px;
+            }
+            .true-story-area {
+                padding: 35px 30px;
+                padding-bottom: 80px;
+            }
+            /* tony robbins area  */
+            .tony-quote-box::after {
+                right: -20px;
+                bottom: -30px;
+                font-size: 20px;
+            }
+            .tony-quote-box p {
+                font-size: 22px;
+            }
+            .tony-robbins-image img {
+                max-width: 320px;
+            }
+            .tony-quote-box::before {
+                font-size: 300px;
+                left: -130px;
+                top: 35px;
+            }
+            .about-tony-robbins {
+                font-size: 19px;
+                max-width: 370px;
+            }
+            /* you get area  */
+            .megazine-book {
+                right: -53px;
+                bottom: 295px;
+                left: 500px;
+            }
+            .you-get-wrapper h4 {
+                font-size: 25px;
+            }
+            .you-get-area {
+                padding: 35px 25px;
+            }
+            .you-get-wrapper {
+                gap: 35px;
+            }
+            .moneybeck-card {
+                padding: 30px 30px;
+            }
+            /* perent says area  */
+            .perent-says-wrapper {
+                padding: 30px 30px;
+                gap: 30px;
+            }
+            .perent-says-wrapper h2 {
+                font-size: 35px;
+            }
+            .perent-says-list {
+                gap: 30px;
+            }
+            .perent-says-list a {
+                width: calc((100% / 2) - 15px);
+            }
+            .perent-says-area {
+                padding: 37px 30px;
+            }
+            /* harlan quote area  */
+            .quoter-info .quoter-name {
+                font-size: 20px;
+            }
+            .quoter-image img {
+                width: 115px;
+                height: 115px;
+            }
+            /* final thoughts area  */
+            .toughts-wrapper h4 {
+                font-size: 35px;
+            }
+            .toughts-wrapper {
+                padding: 30px 55px;
+                gap: 35px;
+            }
+            .toughts-wrapper h2 {
+                font-size: 40px;
+            }
+            .toughts-wrapper .game-price {
+                font-size: 60px;
+            }
+            .game-buy-btn a {
+                font-size: 35px;
+            }
+            .thoughts-block-two {
+                gap: 25px;
+            }
+            .thoughts-block {
+                gap: 25px;
+            }
+            /* free gifts area  */
+            .free-gifts-wrapper h2 {
+                font-size: 35px;
+            }
+            .free-gifts-wrapper h4 {
+                font-size: 30px;
+            }
+            .free-gifts-area {
+                padding: 40px 30px;
+            }
+            .free-gifts-image {
+                max-width: 290px;
+            }
+            .free-gifts-bottom {
+                gap: 30px;
+                padding-inline: 25px;
+            }
+            .free-gifts-wrapper {
+                gap: 40px;
+            }
+            .discover-area {
+                gap: 40px;
+            }
+            .discover-wrapper h2 {
+                font-size: 35px;
+            }
+            .price-details-box a {
+                font-size: 28px;
+            }
+            .package-price h2 {
+                font-size: 65px;
+            }
+            .genius-price-inner {
+                flex-direction: column;
+            }
+        }
+
+        /* Small Screen - Small Mobile  */
+
+        @media screen and (max-width: 767px) {
+            body {
+                font-size: 24px;
+            }
+            .container {
+                max-width: 540px;
+            }
+            /* hero area  */
+            .header-wrapper {
+                text-align: center;
+            }
+            .light-bulb-img {
+                top: -40px;
+                left: -20px;
+                max-width: 90px;
+                height: 90px;
+            }
+            .hero-wrapper {
+                padding-inline: 30px;
+                gap: 30px;
+                padding-block: 30px;
+            }
+            .hero-wrapper h2 {
+                font-size: 32px;
+            }
+            .hero-inner-block p {
+                font-size: 24px;
+            }
+            .imagine-wrapper h4 {
+                font-size: 32px;
+            }
+            .imagine-wrapper {
+                padding: 30px 30px;
+                gap: 15px;
+            }
+            .site-logo img {
+                max-width: 220px;
+            }
+            /* genius area  */
+            .genius-area {
+                padding: 30px 25px;
+            }
+            .genius-power-wrapper {
+                gap: 20px;
+                padding: 25px;
+            }
+            .genius-wrapper h2 {
+                font-size: 32px;
+            }
+            .genius-wrapper {
+                gap: 30px;
+            }
+            .genius-wrapper h2 img {
+                width: 50px;
+            }
+            /* child gain area  */
+            .child-gain-wrapper h4 {
+                font-size: 30px;
+            }
+            .child-gain-wrapper {
+                flex-direction: column;
+                gap: 30px;
+            }
+            .child-gain-area {
+                padding: 30px 40px;
+            }
+            .logo a img {
+                max-width: 250px;
+            }
+            .footer-nav ul li a {
+                font-size: 25px;
+            }
+            .copyright-text p {
+                font-size: 26px;
+            }
+            /* why grade area  */
+            .why-grade-area {
+                padding: 30px;
+            }
+            .why-grade-wrapper {
+                gap: 25px;
+                padding: 30px 30px;
+            }
+            .why-grade-wrapper h4 {
+                font-size: 32px;
+            }
+            .whay-grade-block {
+                gap: 25px;
+            }
+            .opher-brayer-block {
+                flex-direction: column;
+                gap: 25px;
+            }
+            /* secret genius area  */
+            .secret-genius-area {
+                padding: 30px 25px;
+            }
+            .secrect-genius-wrapper h2 {
+                font-size: 32px;
+            }
+            .secrect-genius-wrapper {
+                gap: 25px;
+                padding: 30px 25px;
+            }
+            .genius-actions {
+                gap: 30px;
+                flex-direction: column;
+            }
+            .genius-actions a {
+                font-size: 23px;
+                width: 100%;
+                padding: 15px;
+            }
+            .secret-genius-block {
+                gap: 20px;
+            }
+            /*======= true story area ======== */
+            .story-images {
+                max-width: 330px;
+            }
+            .true-story-wrapper h2 {
+                font-size: 32px;
+            }
+            .true-story-inner {
+                gap: 25px;
+                flex-direction: column;
+            }
+            .true-story-inner .story-content {
+                gap: 25px;
+            }
+            .true-story-area {
+                padding: 35px 30px;
+                padding-bottom: 80px;
+            }
+            .true-story-wrapper {
+                gap: 35px;
+            }
+            /* tony robbins area  */
+            .tony-quote-box::after {
+                right: -20px;
+                bottom: -30px;
+                font-size: 20px;
+            }
+            .tony-quote-box p {
+                font-size: 23px;
+            }
+            .tony-robbins-image img {
+                max-width: 240px;
+                margin-top: -50px;
+            }
+            .tony-quote-box::before {
+                font-size: 250px;
+                left: -110px;
+                top: 20px;
+            }
+            .about-tony-robbins {
+                font-size: 23px;
+                max-width: 100%;
+                z-index: 6;
+            }
+            .tony-robbins-desktop {
+                display: none;
+            }
+            .tony-robbins-full {
+                display: block;
+            }
+            .tony-robbins-area {
+                padding: 0;
+                padding-right: 30px;
+            }
+            .tony-robbins-wrapper {
+                padding-bottom: 95px;
+                gap: 10px;
+            }
+            .tony-robbins-image {
+                z-index: 5;
+            }
+            .tony-quote-box {
+                padding: 30px;
+            }
+            /* you get area  */
+            .megazine-book {
+                display: none;
+            }
+            .you-get-wrapper h4 {
+                font-size: 28px;
+            }
+            .you-get-area {
+                padding: 30px 20px;
+            }
+            .you-get-wrapper {
+                gap: 30px;
+            }
+            .moneybeck-card {
+                padding: 30px 30px;
+            }
+            .megazine-book-image {
+                display: block;
+            }
+            /* perent says area  */
+            .perent-says-wrapper {
+                padding: 25px 20px;
+                gap: 25px;
+            }
+            .perent-says-wrapper h2 {
+                font-size: 32px;
+            }
+            .perent-says-list {
+                gap: 25px;
+            }
+            .perent-says-list a {
+                width: calc((100% / 2) - 15px);
+            }
+            .perent-says-area {
+                padding: 30px 25px;
+            }
+            /* harlan quote area  */
+            .quoter-info .quoter-name {
+                font-size: 23px;
+            }
+            .quoter-image img {
+                width: 95px;
+                height: 95px;
+            }
+            .harlan-quote-wrapper .quote-icons {
+                font-size: 160px;
+                width: 70px;
+                height: 117px;
+            }
+            .quoter-info .quoter-profession {
+                font-size: 22px;
+            }
+            .quote-content p {
+                font-size: 22px;
+            }
+            /* final thoughts area  */
+            .toughts-wrapper h4 {
+                font-size: 32px;
+            }
+            .toughts-wrapper {
+                padding: 30px 35px;
+                gap: 30px;
+            }
+            .toughts-wrapper h2 {
+                font-size: 32px;
+            }
+            .toughts-wrapper .game-price {
+                font-size: 35px;
+            }
+            .game-buy-btn a {
+                font-size: 32px;
+            }
+            .thoughts-block-two {
+                gap: 25px;
+            }
+            .thoughts-block {
+                gap: 20px;
+            }
+            .final-toughts-area {
+                padding: 35px 25px;
+            }
+            /* free gifts area  */
+            .free-gifts-wrapper h2 {
+                font-size: 32px;
+            }
+            .free-gifts-wrapper h4 {
+                font-size: 24px;
+            }
+            .free-gifts-area {
+                padding: 40px 30px;
+            }
+            .free-gifts-image {
+                max-width: 290px;
+            }
+            .free-gifts-bottom {
+                gap: 30px;
+                padding-inline: 25px;
+                flex-direction: column;
+            }
+            .free-gifts-wrapper {
+                gap: 30px;
+            }
+            .discover-top {
+                padding: 25px;
+            }
+            .discover-area {
+                gap: 30px;
+            }
+            .discover-wrapper h2 {
+                font-size: 32px;
+            }
+            .price-details-box a {
+                font-size: 26px;
+            }
+            .package-price h2 {
+                font-size: 65px;
+            }
+            .genius-price-inner {
+                flex-direction: column;
+            }
+            .genius-game-price-card {
+                padding: 30px;
+            }
+            .package-price span {
+                font-size: 35px;
+            }
+            .single-price-card .price-title {
+                font-size: 32px;
+            }
+
+            .genius-wrapper p {
+                text-align: center;
+            }
+            .pera-one p {
+                text-align: left;
+            }
+        }
+
+        /* Xtra Small Screen - Small Mobile  */
+
+        @media screen and (max-width: 575px) {
+            body {
+                font-size: 23px;
+            }
+            .header-area {
+                padding: 15px;
+            }
+            /* hero area  */
+            .header-wrapper {
+                text-align: center;
+            }
+            .light-bulb-img {
+                top: -20px;
+                left: 10px;
+                max-width: 60px;
+                height: 60px;
+            }
+            .hero-wrapper {
+                padding-inline: 20px;
+                gap: 25px;
+                padding-block: 25px;
+            }
+            .hero-wrapper h2 {
+                font-size: 32px;
+                line-height: 35px;
+            }
+            .hero-inner-block p {
+                font-size: 23px;
+                line-height: 30px;
+            }
+            .imagine-wrapper h4 {
+                font-size: 32px;
+            }
+            .imagine-wrapper {
+                padding: 20px 15px;
+                gap: 10px;
+                border-radius: 20px;
+                line-height: 35px;
+            }
+            .site-logo img {
+                max-width: 190px;
+                max-height: 72px;
+            }
+            /* genius area  */
+            .genius-area {
+                padding: 25px 20px;
+            }
+            .genius-power-wrapper {
+                gap: 15px;
+                padding: 20px 15px;
+                line-height: 30px;
+            }
+            .genius-wrapper h2 {
+                font-size: 32px;
+            }
+            .genius-wrapper {
+                gap: 25px;
+            }
+            .genius-wrapper h2 img {
+                width: 40px;
+            }
+            /* child gain area  */
+            .child-gain-wrapper h4 {
+                font-size: 32px;
+            }
+            .child-gain-wrapper {
+                flex-direction: column;
+                gap: 25px;
+            }
+            .child-gain-area {
+                padding: 25px 40px;
+            }
+            /* why grade area  */
+            .why-grade-area {
+                padding: 25px 20px;
+            }
+            .why-grade-wrapper {
+                gap: 40px;
+                padding: 25px 20px;
+            }
+            .why-grade-wrapper h4 {
+                font-size: 32px;
+                line-height: 109%;
+            }
+            .whay-grade-block {
+                gap: 20px;
+            }
+            .opher-brayer-block {
+                flex-direction: column;
+                gap: 25px;
+            }
+            /* secret genius area  */
+            .secret-genius-area {
+                padding: 25px 20px;
+            }
+            .secrect-genius-wrapper h2 {
+                font-size: 32px;
+            }
+            .secrect-genius-wrapper {
+                gap: 25px;
+                padding: 30px 20px;
+            }
+            .genius-actions {
+                gap: 15px;
+                flex-direction: column;
+            }
+            .genius-actions a {
+                font-size: 22px;
+                width: 100%;
+                padding: 20px;
+            }
+            .secret-genius-block {
+                gap: 15px;
+            }
+            /*======= true story area ======== */
+            .story-images {
+                max-width: 330px;
+            }
+            .true-story-wrapper h2 {
+                font-size: 32px;
+            }
+            .true-story-inner {
+                gap: 25px;
+                flex-direction: column;
+            }
+            .true-story-inner .story-content {
+                gap: 34px;
+            }
+            .true-story-area {
+                padding: 25px 20px;
+            }
+            .true-story-wrapper {
+                gap: 25px;
+            }
+            /* tony robbins area  */
+            .tony-quote-box::after {
+                right: -20px;
+                bottom: -9px;
+                font-size: 18px;
+                padding: 10px 20px;
+            }
+            .tony-quote-box p {
+                font-size: 22px;
+            }
+            .tony-robbins-image img {
+                max-width: 190px;
+                margin-top: -35px;
+            }
+            .tony-quote-box::before {
+                font-size: 250px;
+                left: -95px;
+                top: 20px;
+            }
+            .about-tony-robbins {
+                font-size: 20px;
+                max-width: 100%;
+                z-index: 6;
+                left: 20px;
+            }
+            .tony-robbins-desktop {
+                display: none;
+            }
+            .tony-robbins-full {
+                display: block;
+            }
+            .tony-robbins-area {
+                padding: 0;
+                padding-right: 30px;
+            }
+            .tony-robbins-wrapper {
+                padding-bottom: 100px;
+                gap: 0;
+            }
+            .tony-robbins-image {
+                z-index: 5;
+            }
+            .tony-quote-box {
+                padding: 10px 25px;
+                margin-left: -50px;
+            }
+            /* you get area  */
+            .megazine-book {
+                display: none;
+            }
+            .you-get-wrapper h4 {
+                font-size: 32px;
+                padding-inline: 16px;
+            }
+            .you-get-area {
+                padding: 30px 20px;
+            }
+            .you-get-wrapper {
+                gap: 30px;
+            }
+            .moneybeck-card {
+                padding: 30px 25px;
+            }
+            .megazine-book-image {
+                display: block;
+            }
+            /* perent says area  */
+            .perent-says-wrapper {
+                padding: 25px 20px;
+                gap: 25px;
+            }
+            .perent-says-wrapper h2 {
+                font-size: 32px;
+            }
+            .perent-says-list {
+                gap: 25px;
+                flex-direction: column;
+            }
+            .perent-says-list a {
+                width: 100%;
+            }
+            .perent-says-area {
+                padding: 25px 20px;
+            }
+            /* harlan quote area  */
+            .quoter-info .quoter-name {
+                font-size: 20px;
+            }
+            .quoter-image img {
+                width: 80px;
+                height: 80px;
+            }
+            .harlan-quote-wrapper .quote-icons {
+                font-size: 110px;
+                width: 50px;
+                height: 117px;
+            }
+            .quoter-info .quoter-profession {
+                font-size: 20px;
+            }
+            .quote-content p {
+                font-size: 20px;
+                padding-right: 50px;
+            }
+            .harlan-quote-wrapper {
+                padding-inline: 10px;
+            }
+            .quoter-image {
+                position: absolute;
+                right: 15px;
+            }
+            /* final thoughts area  */
+            .toughts-wrapper h4 {
+                font-size: 32px;
+                line-height: 35px;
+            }
+            .toughts-wrapper {
+                padding: 25px 20px;
+                gap: 20px;
+            }
+            .toughts-wrapper h2 {
+                font-size: 32px;
+                line-height: 35px;
+            }
+            .toughts-wrapper .game-price {
+                font-size: 32px;
+            }
+            .game-buy-btn a {
+                font-size: 32px;
+                line-height: 35px;
+            }
+            .thoughts-block-two {
+                gap: 20px;
+            }
+            .thoughts-block {
+                gap: 30px;
+            }
+            .final-toughts-area {
+                padding: 25px 20px;
+            }
+            /* free gifts area  */
+            .free-gifts-wrapper h2 {
+                font-size: 32px;
+                line-height: 35px;
+            }
+            .free-gifts-wrapper h4 {
+                font-size: 23px;
+                margin-top: 7px;
+            }
+            .free-gifts-area {
+                padding: 25px 20px;
+            }
+            .free-gifts-image {
+                max-width: 203px;
+            }
+            .free-gifts-bottom {
+                gap: 20px;
+                padding-inline: 18px;
+                flex-direction: column;
+            }
+            .free-gifts-wrapper {
+                gap: 25px;
+            }
+            .discover-top {
+                padding: 20px;
+            }
+            .discover-area {
+                gap: 25px;
+            }
+            .discover-wrapper h2 {
+                font-size: 32px;
+            }
+            .logo a img {
+                max-width: 200px;
+            }
+            .footer-nav ul li a {
+                font-size: 20px;
+            }
+            .copyright-text p {
+                font-size: 23px;
+            }
+            .footer-nav {
+                padding: 25px 0;
+            }
+
+            .hero-wrapper p {
+                line-height: 135%;
+            }
+            .gain-list-card ul li {
+                line-height: 135%;
+            }
+            .opher-content p {
+                line-height: 130%;
+            }
+            .true-story-wrapper p {
+                line-height: 130%;
+            }
+
+            .toughts-wrapper p {
+                line-height: 130%;
+                font-size: 23px;
+            }
+            .free-gifts-content p {
+                line-height: 130%;
+            }
+            .discover-main li {
+                line-height: 130%;
+            }
+        }
+
+        </style>
+        
+
+    </head>
+    <body>
+        <!-- header area start hare  -->
+        <header class="header-area">
+            <div class="container">
+                <div class="header-wrapper">
+                    <div class="site-logo">
+                        <a href="index.html">
+                            <img src="images/logo.png" alt="">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <!-- header area end hare  -->
+        <!-- hero area start hare  -->
+        <section class="hero-area">
+            <div class="container">
+                <div class="hero-wrapper">
+                    <h2>Give Your Kids the <span>Skills to Think Bigger</span>, Smarter, and WAY Outside the Box </h2>
+                    <div class="hero-video-area">
+                        <div class="video-container">
+                           <div class="video">
+                                <div style="position:relative;padding-top:56.25%;height:0;overflow:hidden;">
+                                <iframe
+                                    src="https://player.vimeo.com/video/1106499649"
+                                    style="position:absolute;top:0;left:0;width:100%;height:100%;"
+                                    frameborder="0"
+                                    allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+                                    allowfullscreen
+                                    title="Vimeo video 1106499649">
+                                </iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-inner-block">
+                        <p class="text-center">We’ve got something <strong>extra special</strong> for you right now... <br> and it’s only available <strong>here and now</strong>. </p>
+                    </div>
+                    <div class="imagine-wrapper">
+                        <h4>Imagine This...</h4>
+                        <p>Your child walks into the world ready to lead, invent, create, and solve big problems... <strong>while their classmates are still stuck memorizing flashcards.</strong>
+                        </p>
+                        <p>Sounds cool, right?</p>
+                        <p>Well, that’s exactly what our <strong>Games of Genius</strong> program helps your child do. </p>
+                        <div class="light-bulb-img">
+                            <img src="images/Light-Bulb.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- hero area end hare  -->
+        <!-- genius area start hare  -->
+        <section class="genius-area">
+            <div class="container">
+                <div class="genius-wrapper">
+                    <h2>
+                        <img src="images/Brain.png" alt="">
+                        <span>What Is Games of Genius?</span>
+                    </h2>
+                    <div class="pera-one">
+                        <p>It’s a fun, award-winning program created by legendary educator Opher Brayer to unlock something we call...</p>
+                    </div>
+                    <h2>"Inventive IQ"</h2>
+                    <div class="genius-power-wrapper">
+                        <p>
+                            <strong>That’s the power to:</strong>
+                        </p>
+                        <ul>
+                            <li>✅ Solve problems on the spot</li>
+                            <li>✅ Think creatively</li>
+                            <li>✅ Make surprising connections</li>
+                            <li>✅ Come up with fresh, brilliant ideas</li>
+                        </ul>
+                        <p>
+                            <strong>And even learn faster in <span>math, music, art, science...</span> you name it! </strong>
+                        </p>
+                    </div>
+                    <p>And your child can build all of that in just <strong>25 minutes a week.</strong>
+                    </p>
+                    <p>Yup... <strong>one game, once a week. That’s it.</strong>
+                    </p>
+                    <p class="text-center">Opher’s worked with musicians, scientists, and even governments… <br> To develop this easy to follow approach that’s HIGHLY effective and that doesn’t take up tons of your time. </p>
+                </div>
+            </div>
+        </section>
+        <!-- genius area end hare  -->
+        <!-- child gain area start hare  -->
+        <section class="child-gain-area">
+            <div class="container">
+                <div class="child-gain-wrapper">
+                    <div class="gain-left">
+                        <h4>Here’s What Your Child <span>Will Gain:</span>
+                        </h4>
+                    </div>
+                    <div class="gain-list-card">
+                        <ul>
+                            <li>📚 Learn ANY subject faster</li>
+                            <li>🧠 Sharpen focus and memory</li>
+                            <li>🎨 Boost creativity and imagination</li>
+                            <li>🎯 Build real-world problem solving skills</li>
+                            <li>🤹 Improve coordination and multitasking</li>
+                            <li>🧩 Make connections across different topics (like a genius!)</li>
+                            <li>💼 Get a major edge in the job market of the future</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- child gain area end hare  -->
+        <!-- why grade area start hare  -->
+        <section class="why-grade-area">
+            <div class="container">
+                <div class="why-grade-wrapper">
+                    <div class="whay-grade-block">
+                        <h4>Why Grades Aren’t Enough Anymore</h4>
+                        <p>Look... we all want our kids to do well in school.</p>
+                        <p>But just getting A’s isn’t a golden ticket anymore.</p>
+                        <p>We're heading into a future where AI is replacing everything from cashiers to doctors to coders.</p>
+                        <p>The top jobs tomorrow?</p>
+                        <p>They’ll go to the people who can:</p>
+                        <ul>
+                            <li>Invent new ideas</li>
+                            <li>Lead with confidence</li>
+                            <li>Think creatively across different fields</li>
+                        </ul>
+                        <p>That’s the kind of brain <strong>Games of Genius</strong> builds. </p>
+                        <p>Not with boring lectures or memorizing facts…</p>
+                        <p>But with fun, brain-boosting games that train kids to see patterns, solve problems, and make wild, creative leaps.</p>
+                    </div>
+                    <h4>Hi, I'm Opher Brayer.</h4>
+                    <p>For the past 40 years, I've been an educator, music teacher and talent specialist.</p>
+                    <div class="opher-brayer-block">
+                        <div class="opher-image">
+                            <img src="images/opher-brayer-img.png" alt="">
+                        </div>
+                        <div class="opher-content">
+                            <p>My mission is to give kids an edge... so they get the best jobs and avoid future hardship. </p>
+                            <p>Decades ago, I discovered a systematic way to turn untalented kids into geniuses. Since then, I've been personally responsible for thousands of "impossible" student transformations…</p>
+                            <p>A number of whom have gone on to make millions in their adult years and become prodigies in their field like Yaron Herman, a world-renowned musician, whose TEDx Talk explains how I got him started…</p>
+                        </div>
+                    </div>
+                    <div class="whay-grade-block">
+                        <p>But most started off as "C" students, or worse. </p>
+                        <p>In fact, I've seen my "education shortcut" work over and over again with "underperformers"… whether due to issues with attention, focus or simply boredom with school.</p>
+                        <p>However, I now believe EVERY child needs this whether gifted or not…</p>
+                        <p>That's because the world is changing rapidly...</p>
+                        <p>It's not just cashiers who are being replaced by self-checkout stations, robots being put in warehouses or the self-driving delivery trucks which are coming... </p>
+                        <p>None of our traditional, well-paid professions are safe. Doctors. Lawyers. Programmers. Math PhDs... all are at risk of displacement by AI and automation.</p>
+                        <p>There's a new headline in the news every day and the pandemic is speeding up this change! </p>
+                        <p>Soft skills are why Google, Amazon, Facebook, Tesla and other leading companies don't require college degrees anymore… </p>
+                        <p>Content changes so quickly and can now be easily found online. </p>
+                        <p>Today's innovative companies need smart people who can think on their feet and invent the future…</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- why grade area end hare  -->
+        <!-- secret genius area start hare  -->
+        <section class="secret-genius-area">
+            <div class="container">
+                <div class="secrect-genius-wrapper">
+                    <h2>The Secret of the Geniuses</h2>
+                    <div class="secret-genius-block">
+                        <p>Ever wonder what made people like Da Vinci, Tesla, or Steve Jobs so brilliant?</p>
+                        <p>They weren’t just smart.</p>
+                        <p>They were <strong>multi-talented.</strong>
+                        </p>
+                        <p>They combined art with science... music with math... design with tech…</p>
+                        <p>And BOOM... changed the world !</p>
+                        <p>
+                            <strong>Games of Genius teaches your child to think just like that.</strong>
+                        </p>
+                        <p>Your kid doesn’t have to be an A+ student.</p>
+                        <p>They just need the right tools to <strong>train their brain</strong> in the right way. </p>
+                        <p>This program builds what we call <strong>“Dynamic Thinking...”</strong> a fancy name for: </p>
+                    </div>
+                    <div class="genius-actions">
+                        <a href="#">🕵️‍♂️ Spotting patterns</a>
+                        <a href="#">🎯 Creating patterns</a>
+                        <a href="#">🔗 Making connections</a>
+                        <a href="#">🧠 Thinking on the fly</a>
+                        <a href="#">💡 Coming up with new ideas from thin air</a>
+                        <a href="#">📈 Magnifying and Optimizing</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- secrect area end hare  -->
+        <!-- true story area start hare  -->
+        <section class="true-story-area">
+            <div class="container">
+                <div class="true-story-wrapper">
+                    <h2>
+                        <span>True Stories.</span> Real Results.
+                    </h2>
+                    <div class="true-story-inner">
+                        <div class="story-content">
+                            <p>Opher’s system has been used for over 40 years around the world.</p>
+                            <p>🎶 He’s turned struggling kids into musical prodigies.</p>
+                            <p>📈 He’s helped entire schools of “average” students <strong>outrank the top kids</strong> in math. </p>
+                            <p>👩‍🎓 His own stepson was failing school... and got into college by age 13.</p>
+                            <p>🎨 His daughter had autism... and now she’s a successful, independent graphic designer.</p>
+                            <p>Even a <strong>prime minister</strong> visited one of his classrooms to see the magic in action. </p>
+                            <p>Why? Because this system <strong>works.</strong>
+                            </p>
+                            <p>Not just for “gifted” kids.</p>
+                            <p>But for <strong>every</strong> child with a brain ready to grow. </p>
+                        </div>
+                        <div class="story-images">
+                            <img src="images/Opher-and-Kids.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- true story area end hare  -->
+        <!-- tony robbins area start hare  -->
+        <section class="tony-robbins-area">
+            <div class="container">
+                <div class="tony-robbins-wrapper">
+                    <div class="tony-robbins-image">
+                        <img class="tony-robbins-desktop" src="images/tony-robbins.png" alt="">
+                        <img class="tony-robbins-full" src="images/tony-robbins-full.png" alt="">
+                    </div>
+                    <div class="tony-quote-box">
+                        <p>
+                            <strong>Opher Brayer</strong> is the real deal. He can teach you how to unlock the genius in your child.
+                        </p>
+                    </div>
+                    <div class="about-tony-robbins">
+                        <p>World-renowned motivational speaker, life coach and #1 best-selling author.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- tony rabbins area end hare  -->
+        <!-- you get area start hare  -->
+        <section class="you-get-area">
+            <div class="container">
+                <div class="you-get-wrapper">
+                    <h4>Here’s What You Get:</h4>
+                    <p>With this one-time special offer, made just for parents like you, you’ll get:</p>
+                    <ul>
+                        <li>✅ Six months of Games of Genius</li>
+                        <li>✅ Fun 25-minute weekly games</li>
+                        <li>✅ A cool themed booklet with lessons & worksheets</li>
+                        <li>✅ Easy progress tracking for your child’s Inventive IQ</li>
+                        <li>✅ Perfect for ages 6 to 13</li>
+                    </ul>
+                    <!-- for mobile   -->
+                    <div class="megazine-book-image">
+                        <img src="images/Open-Magazine.png" alt="">
+                    </div>
+                    <div class="moneybeck-card">
+                        <div class="moneybeck-left">👉🏻 </div>
+                        <div class="moneybeck-content">
+                            <p>
+                                <span>6 MONTH MONEYBACK GUARANTEE</span>
+                            </p>
+                            <p>Try it for a six months.</p>
+                            <p>If you don’t see your child becoming more focused, imaginative, and excited to learn...</p>
+                            <p>If you don’t feel more connected as a parent...</p>
+                            <p>If you’re not blown away by the transformation...</p>
+                            <p>Just let us know, and we’ll give you 100% of your money back.</p>
+                            <p>No questions. No guilt trips.</p>
+                            <p>You literally have <strong>nothing to lose.</strong>
+                            </p>
+                        </div>
+                        <div class="megazine-book">
+                            <img src="images/Open-Magazine.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- you get area end hare  -->
+        <!-- perent says area start hare  -->
+        <section class="perent-says-area">
+            <div class="container">
+                <div class="perent-says-wrapper">
+                    <h2>💬 What Parents Are Saying:</h2>
+                    <div class="perent-says-list">
+                        <a href="#">
+                            <img src="images/perent-img-1.png" alt="">
+                        </a>
+                        <a href="#">
+                            <img src="images/perent-img-2.png" alt="">
+                        </a>
+                        <a href="#">
+                            <img src="images/perent-img-3.png" alt="">
+                        </a>
+                        <a href="#">
+                            <img src="images/perent-img-4.png" alt="">
+                        </a>
+                        <a href="#">
+                            <img src="images/perent-img-5.png" alt="">
+                        </a>
+                        <a href="#">
+                            <img src="images/perent-img-6.png" alt="">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- perent says area end hare  -->
+        <!-- harlan quote area start hare  -->
+        <section class="harlan-quote-area">
+            <div class="container">
+                <div class="harlan-quote-wrapper">
+                    <div class="quote-icons">“</div>
+                    <div class="quote-content">
+                        <p>After a career of 40 years in education including a doctorate, I found Opher’s work revolutionary looking into the future, either students will use the techniques Opher teaches or be left behind.</p>
+                        <div class="quoter-info">
+                            <div class="quoter-name">
+                                <span>Harlan Kilstein,</span> PhD
+                            </div>
+                            <div class="quoter-profession">— Digital marketing pioneer and mentor to online entrepreneurs.</div>
+                        </div>
+                    </div>
+                    <div class="quoter-image">
+                        <img src="images/harlan-kilstein-review.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- harlen area end hare  -->
+        <!-- final toughts area start hare  -->
+        <section class="final-toughts-area">
+            <div class="container">
+                <div class="toughts-wrapper">
+                    <h4>Final Thoughts From One Parent to Another:</h4>
+                    <div class="thoughts-block">
+                        <p>You’re here because you want the best for your kid.</p>
+                        <p>Not just good grades... but a real advantage in life.</p>
+                        <p>A way to help them grow into a confident, creative, future-ready human who loves to learn and knows how to lead.</p>
+                        <p>That’s exactly what Games of Genius is built to do.</p>
+                        <p>So click below, grab your spot, and let’s help your child unlock the genius that’s already inside them.</p>
+                    </div>
+                    <h2>Try Games of Genius TODAY</h2>
+                    <div class="genius-game-images">
+                        <img src="images/gemois-game.png" alt="">
+                    </div>
+                    <div class="game-price">JUST $77 Today</div>
+                    <div class="game-buy-btn">
+                        <a href="https://play.mindfinity.com/checkout2023.html" target="_blank">Try Games of Genius</a>
+                    </div>
+                    <div class="thoughts-block-two">
+                        <p>You really can rewire your child's brain in only 5 minutes a day!</p>
+                        <p>Give your child a future edge by playing games designed to develop talents in four areas of cognition that schools don't teach:</p>
+                        <p>🧮 <strong>Pattern recognition</strong> - The ability to recognize emotional, intellectual, or physical patterns and how they are built and connected. </p>
+                        <p>🖍 <strong> Pattern design</strong> - The ability to detect different pattern elements and re-design them in a systematic order to generate a product, service, or behavior. </p>
+                        <p>🤓 <strong>Analogy</strong> - Techniques that help people make the connection between one experience in their lives and another. </p>
+                        <p>🕑 <strong>Real time composition</strong> – The ability to fuse recognized and designed patterns and find the common denominator. </p>
+                        <p>These are the foundations of dynamic, polymath thinking. We use them to systematically develop talent in multiple disciplines and build Inventive IQ, which is the human capability to invent, solve or innovate using a trained imagination.</p>
+                        <p>Our award-winning games start very simply and build in complexity over time as your pattern recognition and imagination improve… In fact, your brain wouldn't be capable of playing game 200 right now. You must build one brain connection at a time...</p>
+                        <p>You can begin with kids as young as 3, but even grandparents love to play them!</p>
+                        <p>Learning to see in patterns and think in patterns is a key part of transforming the mind. It's a building block of imagination... and the secret to picking up new skills faster.</p>
+                        <p>Remember, the true "superpower" of high performers is not how well they can memorize facts and figures from their textbooks… It's the rare ability to see patterns and apply imagination.</p>
+                        <p>This is what makes people like Leonardo DaVinci, Nikola Tesla, Steve Jobs and Elon Musk so unique.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- free gift area start hare  -->
+        <section class="free-gifts-area">
+            <div class="container">
+                <div class="free-gifts-wrapper">
+                    <div class="free-gifts-top">
+                        <h2>FREE GIFT  ($3,300 Value):</h2>
+                        <h4>Instant Access To The  Toronto Parents Workshop</h4>
+                    </div>
+                    <div class="free-gifts-bottom">
+                        <div class="free-gifts-image">
+                            <img src="images/free-gift.png" alt="">
+                        </div>
+                        <div class="free-gifts-content">
+                            <p>Recently, parents paid $3,300 each to attend Opher Brayer's 5-day workshop in Toronto to learn how to play our games, coach their kids, and become more supportive parents.</p>
+                            <p>We're making the entire workshop available as a FREE GIFT to you when you enroll.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- free gift area end hare  -->
+        <!-- discover area start hare  -->
+        <section class="discover-area">
+            <div class="discover-top">
+                <div class="container">
+                    <div class="discover-wrapper">
+                        <h2>What You’ll Discover</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                <div class="discover-main">
+                    <ul>
+                        <li>How kids can build a more imaginative mind, become extraordinary innovators and outperform their peers</li>
+                        <li>How to expand your child's unique talents across multiple fields</li>
+                        <li>How to develop the "natural" mathematical brain and imagination</li>
+                        <li>Futurism: How to spot trends, make sense of them, and avoid surprises in your life and your child's life</li>
+                        <li>The most impressive innovations you've never heard of and will see in the next few years and why they matter</li>
+                        <li>How to strengthen your child's talents without being an expert</li>
+                        <li>How the most complex rhythm in music that even most musicians can't play can be taught in minutes to non-musicians using simple math</li>
+                        <li>How to help support your child's ability to learn, increase comprehension, and raise their Inventive IQ</li>
+                        <li>Proven methods and techniques that can help make your child more intelligent, creative and prepared for a successful future</li>
+                        <li>How to raise kind humans… and the importance of empathy in a technology-centric world</li>
+                        <li>The secret to getting kids engaged whether practicing music, martial arts or anything – even for hours a day – without forcing it</li>
+                        <li>How to coach your child to greater success by asking three specific questions each day</li>
+                        <li>What to say (and not say) if you want your child to reach greatness</li>
+                        <li>Why YOU actually need to play these games too… to stay sharp and keep yourself relevant!</li>
+                    </ul>
+                    <div class="toughts-wrapper">
+                        <h2>Are You Ready to Give Your Child the Future They Deserve?</h2>
+                        <div class="game-price">JUST $77 Today</div>
+                        <div class="genius-game-images">
+                            <img src="images/gemois-game.png" alt="">
+                        </div>
+                        <div class="game-buy-btn">
+                            <a href="https://play.mindfinity.com/checkout2023.html" target="_blank">Try Games of Genius</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- footer area start hare  -->
+        <footer class="footer-area">
+            <div class="container">
+                <div class="footer-wapper">
+                    <div class="logo">
+                        <a href="#">
+                            <img src="images/footer-logo.png" alt="">
+                        </a>
+                    </div>
+                    <div class="footer-nav">
+                        <ul>
+                            <li>
+                                <a href="#">About</a>
+                            </li>
+                            <li>
+                                <a href="#">Privacy</a>
+                            </li>
+                            <li>
+                                <a href="#">Terms of Service</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="copyright-text">
+                        <p>Copyright © MindFinity LLC</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
